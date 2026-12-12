@@ -1,0 +1,44 @@
+{
+  "input": "data/input.ply",
+  "output_dir": "结果",
+  "voxel_m": 0.05,
+  "terrain_cloth_m": 0.5,
+  "candidate_height_m": [
+    0.2,
+    1.2
+  ],
+  "direction_step_deg": 0.5,
+  "projection_grid_m": 0.1,
+  "projection_smooth_m": 0.08,
+  "peak_distance_m": 0.5,
+  "peak_prominence_fraction": 0.1,
+  "row_width_m": [
+    0.25,
+    1.8
+  ],
+  "segment_m": 0.5,
+  "local_min_voxels": 12,
+  "local_longitudinal_coverage": 0.6,
+  "width_quantiles": [
+    0.05,
+    0.95
+  ],
+  "boundary_margin_m": 0.05,
+  "minimum_row_length_m": 2,
+  "minimum_observed_fraction": 0.5,
+  "max_inferred_gap_m": 0.5,
+  "score_grid_m": 0.1,
+  "evaluation": {
+    "field": "scalar_gt_semantic",
+    "plant_id": 4,
+    "label_names": {
+      "0": "顶部",
+      "1": "地面",
+      "3": "墙",
+      "4": "植株",
+      "7": "挂绳",
+      "9": "噪点"
+    }
+  },
+  "minimum_observed_run_m": 1.0
+}

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+/_work/
+/结果*/
+/data/
+*.las
+*.laz
+*.ply
+*.npy
+*.npz
